@@ -1,0 +1,7 @@
+tools used:
+pandas
+numpy
+matplotlib
+scikit-learn
+torch
+understanding of basics of dsp and filters
